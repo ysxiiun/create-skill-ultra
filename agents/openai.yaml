@@ -1,0 +1,7 @@
+interface:
+  display_name: "Easy Skills Manager"
+  short_description: "2.2.0：创建、审计、修复 skill，安全更新公共仓库、同步并巡检用户端点"
+  default_prompt: "Use $easy-skills-manager to create, install, audit, repair, sync, or diagnose user-level skills across Codex, Claude Code, Gemini, Antigravity/T3, OpenCode, and Qoder."
+
+policy:
+  allow_implicit_invocation: true

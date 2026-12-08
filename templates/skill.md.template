@@ -1,0 +1,21 @@
+---
+name: {{skill_name}}
+description: {{description}}
+---
+
+# {{skill_title}}
+
+## Overview
+
+{{overview}}
+
+## Workflow
+
+1. Clarify the user's goal and identify the relevant inputs.
+2. Read only the reference files needed for the current task.
+3. Perform the task using the repo's existing conventions and available tools.
+4. Validate the result and report any skipped or risky steps.
+
+## References
+
+- Add focused references under `references/` and link them here when needed.
